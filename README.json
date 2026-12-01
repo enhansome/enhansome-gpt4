@@ -21,7 +21,7 @@
                 "open_issues": 0,
                 "owner": "mayooear",
                 "repo": "ai-pdf-chatbot-langchain",
-                "stars": 16570,
+                "stars": 16568,
                 "topics": [
                   "agents",
                   "ai",
@@ -70,10 +70,10 @@
                 "language": "TypeScript",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-26T03:35:40Z",
-                "open_issues": 197,
+                "open_issues": 199,
                 "owner": "Helicone",
                 "repo": "helicone",
-                "stars": 6297,
+                "stars": 6296,
                 "topics": [
                   "agent-monitoring",
                   "analytics",
@@ -110,11 +110,11 @@
                 "id": 582432706,
                 "language": "JavaScript",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-27T20:45:08Z",
+                "last_commit": "2026-11-30T16:36:30Z",
                 "open_issues": 498,
                 "owner": "brianpetro",
                 "repo": "obsidian-smart-connections",
-                "stars": 5584,
+                "stars": 5587,
                 "topics": [
                   "chatgpt",
                   "claude",
@@ -228,7 +228,7 @@
                 "open_issues": 10,
                 "owner": "melih-unsal",
                 "repo": "DemoGPT",
-                "stars": 1905,
+                "stars": 1904,
                 "topics": [
                   "agent",
                   "agents",
@@ -735,7 +735,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T19:33:44.303Z",
+    "last_updated": "2026-12-01T00:23:15.348Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of prompts, tools, and resources regarding the GPT-4 language model.",
@@ -744,7 +744,7 @@
       "language": null,
       "license": "CC0-1.0",
       "last_commit": "2024-03-18T13:30:43Z",
-      "open_issues": 14,
+      "open_issues": 13,
       "owner": "radi-cho",
       "repo": "awesome-gpt4",
       "stars": 2233,

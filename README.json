@@ -70,10 +70,10 @@
                 "language": "TypeScript",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-26T03:35:40Z",
-                "open_issues": 199,
+                "open_issues": 201,
                 "owner": "Helicone",
                 "repo": "helicone",
-                "stars": 6296,
+                "stars": 6297,
                 "topics": [
                   "agent-monitoring",
                   "analytics",
@@ -114,7 +114,7 @@
                 "open_issues": 498,
                 "owner": "brianpetro",
                 "repo": "obsidian-smart-connections",
-                "stars": 5587,
+                "stars": 5591,
                 "topics": [
                   "chatgpt",
                   "claude",
@@ -164,7 +164,7 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-11-23T23:37:43Z",
-                "open_issues": 4,
+                "open_issues": 5,
                 "owner": "llm-workflow-engine",
                 "repo": "llm-workflow-engine",
                 "stars": 3717,
@@ -228,7 +228,7 @@
                 "open_issues": 10,
                 "owner": "melih-unsal",
                 "repo": "DemoGPT",
-                "stars": 1904,
+                "stars": 1906,
                 "topics": [
                   "agent",
                   "agents",
@@ -269,7 +269,7 @@
                 "open_issues": 48,
                 "owner": "Kav-K",
                 "repo": "GPTDiscord",
-                "stars": 1852,
+                "stars": 1851,
                 "topics": [
                   "artificial-intelligence",
                   "asyncio",
@@ -735,7 +735,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T00:23:15.348Z",
+    "last_updated": "2026-12-02T09:28:59.224Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of prompts, tools, and resources regarding the GPT-4 language model.",
